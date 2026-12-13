@@ -1,0 +1,20 @@
+{
+  "name": "plantpal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "www": "node tools/prepare-www.mjs",
+    "android": "node tools/prepare-www.mjs && npx cap sync android && node tools/android-setup.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/local-notifications": "^7.0.0",
+    "@fontsource/balsamiq-sans": "^5.0.0",
+    "@fontsource/nunito": "^5.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+#tour { position: fixed; inset: 0; z-index: 35; }
+.spot { position: fixed; border: 4px solid var(--sun); border-radius: 22px; box-shadow: 0 0 0 200vmax rgba(8, 26, 16, .68); transition: left .25s, top .25s, width .25s, height .25s; pointer-events: none; }
+.spot.none { left: 50% !important; top: 40% !important; width: 0 !important; height: 0 !important; border: 0; }
+.guide { position: fixed; left: 50%; translate: -50% 0; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: min(456px, calc(100% - 20px)); max-height: calc(100% - 24px); overflow-y: auto; display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 6px 10px; align-items: end; padding: 12px; background: var(--surface); border: 3px solid var(--sun); border-radius: 26px; box-shadow: var(--shadow); animation: rise .35s ease-out; }
+.guide.top { bottom: auto; top: calc(12px + env(safe-area-inset-top, 0px)); }
+.guide-pal { align-self: center; }
+.guide-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; font-family: var(--display); }
+.guide-head span { font: 800 .8rem var(--body); color: var(--muted); }
+#tour-text { font-size: .95rem; line-height: 1.4; }
+.guide-buttons { grid-column: 1 / -1; display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+.guide-buttons .link { margin-right: auto; color: var(--muted); font-size: .9rem; }
+.guide-pal svg { display: block; width: 100%; height: auto; }
+.greet { display: flex; align-items: center; gap: 10px; }
+.greet > div { flex: 1; min-width: 0; }
+.sunny-btn { width: 64px; flex: none; padding: 2px; border: 2px solid var(--sun); border-bottom-width: 5px; border-radius: 20px; background: var(--sun-soft); }
+.sunny-btn svg { display: block; width: 100%; height: auto; }
+.sunny-row { display: flex; align-items: center; gap: 12px; }
+.sunny-row svg { width: 72px; flex: none; }
+@media (max-width: 350px) { .guide { grid-template-columns: 66px minmax(0, 1fr); } #tour-text { font-size: .86rem; } }

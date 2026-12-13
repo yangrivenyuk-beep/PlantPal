@@ -1,0 +1,11 @@
+/* Яркие кнопки и метки всегда с тёмным текстом: читается в обеих темах. */
+.btn-primary, .btn-water, .btn-danger, .chip-overdue, .chip-today, .lang[aria-pressed=true], .type[aria-pressed=true], .fx b, .reward, #toast button { color: var(--on-accent); }
+.thumb, .frame, .photo-big, .photo-preview { background: var(--mint); }
+.frame-thirsty { background: var(--pink-soft); }
+.teaser { border-color: var(--sun); }
+.brand small { display: block; font: 800 .72rem var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.sub { color: var(--muted); }
+.tools { display: flex; gap: 8px; flex: none; }
+/* ночное окно */
+:root[data-theme="dark"] .sun { box-shadow: 0 0 0 10px rgba(243, 240, 208, .16); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .sun { box-shadow: 0 0 0 10px rgba(243, 240, 208, .16); } }

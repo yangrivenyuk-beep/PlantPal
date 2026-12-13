@@ -1,0 +1,7 @@
+{
+  "appId": "com.plantpal.app",
+  "appName": "PlantPal",
+  "webDir": "www",
+  "backgroundColor": "#f4f8e9",
+  "android": { "adjustMarginsForEdgeToEdge": "auto" }
+}
